@@ -1,10 +1,15 @@
 # Hi, I’m Andy Ohanson
 
-I’m studying **Computer Programming and Analysis at Humber** and looking for a **May 2027 internship or co-op** in cybersecurity, cloud security or software development. **April 2027 - expected graduation**
+I’m studying **Computer Programming and Analysis at Humber** and expect to graduate in **April 2027**. I’m looking for a **May 2027 internship or co-op** in cybersecurity, cloud security, cloud engineering, DevOps or software development.
 
-My previous IT support experience shapes how I investigate security issues. I reproduce the problem, check what changed and verify the fix. My recent labs focus on file integrity and database access controls.
+My previous IT support experience shapes how I investigate security issues. I reproduce the problem, check what changed and verify the fix. My recent projects cover cloud deployment, file integrity and database access controls.
 
 ## Featured projects
+
+### [AWS ECS Fargate and Docker](https://github.com/andy-ohanson/aws-ecs-fargate-django#readme)
+
+- **AWS deployment.** In a December 2026 lab, I deployed a course application from Docker Hub to AWS ECS Fargate. An Application Load Balancer routed traffic to **two healthy tasks across two Availability Zones**. I checked startup and migration logs in CloudWatch. [Target health](https://github.com/andy-ohanson/aws-ecs-fargate-django/blob/main/evidence/target-health.png) · [Zone placement](https://github.com/andy-ohanson/aws-ecs-fargate-django/blob/main/evidence/zones.png) · [CloudWatch logs](https://github.com/andy-ohanson/aws-ecs-fargate-django/blob/main/evidence/startup.png)
+- **Independent Django demo.** The portfolio includes a separate movie catalog and read-only API. In GitHub Actions, **all 10 Django unit tests passed**. The workflow validated Docker Compose, built the image and verified that the container ran as **non-root UID 10001**. Container health checks and HTTP smoke tests for the homepage, API and `/health/` passed. [CI run](https://github.com/andy-ohanson/aws-ecs-fargate-django/actions/runs/52368153717)
 
 ### [Network Security Labs](https://github.com/andy-ohanson/network-security-labs)
 
@@ -20,6 +25,7 @@ My previous IT support experience shapes how I investigate security issues. I re
 
 ## Technical skills
 
-- **Security** — File integrity monitoring, access auditing, role-based access control and SQL injection testing
-- **Development** — Python, T-SQL, stored procedures, AWS, Docker, Java, Spring Boot, JavaScript, Django and React, unit testing with `unittest` and GitHub Actions
-- **Platforms** — Kali Linux, Windows, Azure SQL Database and Microsoft Entra
+- **Security** — File integrity monitoring, access auditing, role-based access control, Microsoft Entra and SQL injection testing
+- **Cloud and DevOps** — AWS ECS Fargate, Application Load Balancer, CloudWatch, Docker, Docker Compose, Docker Hub, GitHub Actions, Kali Linux and Windows
+- **Software Development** — Python, Django, Java, Spring Boot, JavaScript, React, REST APIs and unit testing with `unittest`
+- **Databases** — Azure SQL Database, T-SQL, stored procedures, row-level security and SQLite
