@@ -1,6 +1,6 @@
 # Hi, I’m Andy Ohanson
 
-I’m studying **Computer Programming and Analysis at Humber** and looking for a **May 2027 internship or co-op** in cybersecurity, cloud security or software development.
+I’m studying **Computer Programming and Analysis at Humber** and looking for a **May 2027 internship or co-op** in cybersecurity, cloud security or software development. **April 2027 - expected graduation**
 
 My previous IT support experience shapes how I investigate security issues. I reproduce the problem, check what changed and verify the fix. My recent labs focus on file integrity and database access controls.
 
@@ -21,5 +21,5 @@ My previous IT support experience shapes how I investigate security issues. I re
 ## Technical skills
 
 - **Security** — File integrity monitoring, access auditing, role-based access control and SQL injection testing
-- **Development** — Python, T-SQL, stored procedures, unit testing with `unittest` and GitHub Actions
+- **Development** — Python, T-SQL, stored procedures, AWS, Docker, Java, Spring Boot, JavaScript, Django and React, unit testing with `unittest` and GitHub Actions
 - **Platforms** — Kali Linux, Windows, Azure SQL Database and Microsoft Entra
