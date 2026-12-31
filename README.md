@@ -1,10 +1,18 @@
 # Hi, I’m Andy Ohanson
 
-I’m studying **Computer Programming and Analysis at Humber** and expect to graduate in **April 2027**. I’m available for a **May 2027 internship or co-op** as a SOC analyst or in cybersecurity, cloud security, cloud engineering or DevOps.
+I’m studying **Computer Programming and Analysis at Humber** and expect to graduate in **April 2027**. I’m available for a **May 2027 internship or co-op** in data engineering, business intelligence, data analytics, cybersecurity, cloud security, cloud engineering, DevOps or SOC analysis.
 
-My IT support experience taught me to reproduce problems, trace changes and verify fixes. In coursework, I’ve applied that approach to security investigations and cloud deployments in controlled lab environments.
+My IT support experience taught me to reproduce problems, trace changes and verify fixes. In coursework, I’ve applied that approach to data pipelines, security investigations and cloud deployments in controlled lab environments.
 
 ## Featured projects
+
+### [Olist E-Commerce Data Platform](https://github.com/andy-ohanson/olist-ecommerce-data-platform)
+
+**Group coursework.** I analyzed monthly sales trends and product category performance across **96,478 delivered orders**, **110,197 order items** and **R$13.22 million in merchandise sales**. Our team ingested MySQL data into HDFS with Sqoop, built a Hive sales table in ORC format and queried it with PySpark in Apache Zeppelin.
+
+**Independent extension.** I built a Python and SQLite pipeline with data quality checks and a reproducible business intelligence dashboard. It reproduced **all eight historical exports** locally. All **11 automated tests** passed on both Windows and Ubuntu in GitHub Actions.
+
+[Dashboard](https://github.com/andy-ohanson/olist-ecommerce-data-platform/blob/main/visuals/dashboard.png) · [Historical Zeppelin notebook](https://github.com/andy-ohanson/olist-ecommerce-data-platform/blob/main/docs/olist-zeppelin-notebook.pdf) · [Data quality report](https://github.com/andy-ohanson/olist-ecommerce-data-platform/blob/main/evidence/full-dataset-quality.json) · [Windows CI](https://github.com/andy-ohanson/olist-ecommerce-data-platform/actions/runs/52874298031/job/163687165012) · [Ubuntu CI](https://github.com/andy-ohanson/olist-ecommerce-data-platform/actions/runs/52874298031/job/163687164732)
 
 ### [Azure SQL Database Security](https://github.com/andy-ohanson/database-security)
 
@@ -37,7 +45,8 @@ My independent Django demo passed **10 unit tests**. CI validated Docker Compose
 
 ## Technical skills
 
+- **Data engineering and analytics** — ETL, analytical data modeling, data quality validation, Hadoop, HDFS, Hive, Sqoop, PySpark and Apache Zeppelin
 - **Security and monitoring** — Azure Monitor, Log Analytics, KQL, Microsoft Entra, role-based access control, file integrity, Kali Linux, Windows, Cisco ASA, VLANs, static routing, ICMP inspection and ACLs
 - **Cloud and DevOps** — EC2 networking, Amazon S3, CloudFormation (IaC), Auto Scaling, ECS Fargate, Application Load Balancer, CloudWatch, Docker, Docker Compose, Docker Hub and GitHub Actions
-- **Databases** — Azure SQL Database, T-SQL, Dynamic Data Masking, sensitivity classification, row-level security, stored procedures, SQL injection testing and SQLite
+- **Databases** — Azure SQL Database, T-SQL, Dynamic Data Masking, sensitivity classification, row-level security, stored procedures, SQL injection testing, MySQL and SQLite
 - **Development** — Python, Django, Java, Spring Boot, JavaScript, React, REST APIs and `unittest`
